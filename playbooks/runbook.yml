@@ -8,6 +8,7 @@
   handlers:
     - name: Restart Bind
       ansible.builtin.command: "docker restart {{ bind_name }}"
+      changed_when: true
 
   tasks:
     - name: Update static primary zone files
